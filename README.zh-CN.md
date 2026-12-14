@@ -8,25 +8,19 @@ Drama2Game 能在 **30 分钟内**将一段含有打斗场面的短剧自动转�
 
 ## 演示
 
+下方预览会完整静音循环播放，点击画面可获取有声 MP4。
+
 ### 示例 1
 
-**[游戏实录（MP4）](./video/demo1.mp4)**
-
-<video controls playsinline preload="metadata" width="720" src="./video/demo1.mp4"></video>
-
-**[原版短剧（MP4）](./video/demo1_drama.mp4)**
-
-<video controls playsinline preload="metadata" width="720" src="./video/demo1_drama.mp4"></video>
+| [游戏实录 · 0:36](./video/demo1.mp4?raw=true) | [原版短剧 · 0:20](./video/demo1_drama.mp4?raw=true) |
+| :---: | :---: |
+| [![示例 1 游戏实录](./video/previews/demo1.webp)](./video/demo1.mp4?raw=true) | [![示例 1 原版短剧](./video/previews/demo1_drama.webp)](./video/demo1_drama.mp4?raw=true) |
 
 ### 示例 2
 
-**[游戏实录（MP4）](./video/demo2.mp4)**
-
-<video controls playsinline preload="metadata" width="720" src="./video/demo2.mp4"></video>
-
-**[原版短剧（MP4）](./example/source/fight.mp4)**
-
-<video controls playsinline preload="metadata" width="720" src="./example/source/fight.mp4"></video>
+| [游戏实录 · 0:30](./video/demo2.mp4?raw=true) | [原版短剧 · 0:20](./example/source/fight.mp4?raw=true) |
+| :---: | :---: |
+| [![示例 2 游戏实录](./video/previews/demo2.webp)](./video/demo2.mp4?raw=true) | [![示例 2 原版短剧](./video/previews/fight.webp)](./example/source/fight.mp4?raw=true) |
 
 ## 使用方法
 

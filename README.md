@@ -8,25 +8,19 @@ Works with **GPT-6.3-Astra** and later versions.
 
 ## Demos
 
+The full previews loop without sound. Select a preview to get the MP4 with audio.
+
 ### Demo 1
 
-**[Gameplay (MP4)](./video/demo1.mp4)**
-
-<video controls playsinline preload="metadata" width="720" src="./video/demo1.mp4"></video>
-
-**[Original short drama (MP4)](./video/demo1_drama.mp4)**
-
-<video controls playsinline preload="metadata" width="720" src="./video/demo1_drama.mp4"></video>
+| [Gameplay · 0:36](./video/demo1.mp4?raw=true) | [Original short drama · 0:20](./video/demo1_drama.mp4?raw=true) |
+| :---: | :---: |
+| [![Demo 1 gameplay](./video/previews/demo1.webp)](./video/demo1.mp4?raw=true) | [![Demo 1 original short drama](./video/previews/demo1_drama.webp)](./video/demo1_drama.mp4?raw=true) |
 
 ### Demo 2
 
-**[Gameplay (MP4)](./video/demo2.mp4)**
-
-<video controls playsinline preload="metadata" width="720" src="./video/demo2.mp4"></video>
-
-**[Original short drama (MP4)](./example/source/fight.mp4)**
-
-<video controls playsinline preload="metadata" width="720" src="./example/source/fight.mp4"></video>
+| [Gameplay · 0:30](./video/demo2.mp4?raw=true) | [Original short drama · 0:20](./example/source/fight.mp4?raw=true) |
+| :---: | :---: |
+| [![Demo 2 gameplay](./video/previews/demo2.webp)](./video/demo2.mp4?raw=true) | [![Demo 2 original short drama](./video/previews/fight.webp)](./example/source/fight.mp4?raw=true) |
 
 ## How to Use
 
