@@ -1,0 +1,4 @@
+interface:
+  display_name: "Drama2Game"
+  short_description: "Turn a short drama into an offline playable 3D fight"
+  default_prompt: "Use $drama2game to turn my short drama into a single offline HTML game with the original opening, an interactive 3D fight, and the original ending."

@@ -1,0 +1,22 @@
+# Ignore local agent configuration at any depth.
+.agent/
+.agents/
+.codex/
+.claude/
+
+# Keep only the original inputs and the packaged game in the example.
+/example/*
+!/example/source/
+!/example/scene/
+!/example/character/
+!/example/enemy/
+!/example/index.html
+
+# The media helper extracts frames alongside the supplied artwork.
+/example/**/frames/
+
+# Ignore local metadata and temporary files inside the input folders.
+/example/**/.DS_Store
+/example/**/Thumbs.db
+/example/**/*.tmp
+/example/**/*~
